@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-16T10:10:00.000Z" agent="SmartFarmArchitect" version="24.7.17" type="device">
+  <diagram id="iot_edge_arch_v1" name="IoT and Offline Edge Architecture">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1680" pageHeight="1040" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="title" value="SMART FARM — IOT &amp; EDGE BOX ARCHITECTURE (3-STAGE PHASED IOT + OFFLINE-FIRST EDGE AGENT)&#10;Stage 1 Virtual Simulator ($0) • Stage 2 ESP32 Bench (~$40-$65) • Stage 3 LoRaWAN Scale • Jetson SQLite Offline Fail-Safe" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1b4332;strokeColor=#081c15;strokeWidth=1.6;fontColor=#ffffff;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="1620" height="68" as="geometry" />
+        </mxCell>
+
+        <!-- Stage 1 -->
+        <mxCell id="z_s1" value="STAGE 1 — ZERO-HARDWARE VIRTUAL SIMULATOR ($0 • Weeks 5–7)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#fefce8;strokeColor=#ca8a04;strokeWidth=1.5;fontColor=#854d0e;fontSize=12;fontStyle=1;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="30" y="108" width="510" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_a" value="Python MQTT Sensor Replayer&#10;MmCows / ActBeCalf -> 2+ Virtual Farms (50 Collars)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#ca8a04;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="55" y="148" width="460" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_b" value="CLI Fault Injector&#10;--inject-fever | --inject-fall | --inject-thi" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="55" y="220" width="460" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_c" value="FFmpeg Virtual PoE RTSP Camera Loops&#10;Streams recorded barn videos into MediaMTX" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#ca8a04;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="55" y="288" width="460" height="58" as="geometry" />
+        </mxCell>
+
+        <!-- Stage 2 -->
+        <mxCell id="z_s2" value="STAGE 2 — ESP32 SOLDERLESS BENCH PROTOTYPES (~$40–$65 • Weeks 8–10)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#f0fdf4;strokeColor=#16a34a;strokeWidth=1.5;fontColor=#15803d;fontSize=12;fontStyle=1;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="570" y="108" width="540" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_a" value="1. Barn Environmental Hub (ESP32)&#10;SHT31 (I2C GPIO 21/22: Temp/RH/THI) + MQ-135 (GPIO 34: NH3)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="595" y="148" width="490" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_b" value="2. Wearable Collar Mockup (ESP32-S3 • Vet-Safe Rounded Case)&#10;MPU6050 (3-Axis IMU -> On-Chip ODBA) + DS18B20/TMP117 + Deep Sleep" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="595" y="220" width="490" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_c" value="3. Local Offline Barn Siren (ESP32 + GPIO 25 Buzzer &amp; Red LED)&#10;Subscribes to Local LAN MQTT SIREN_ON Command (&lt; 5s Trigger)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="595" y="292" width="490" height="54" as="geometry" />
+        </mxCell>
+
+        <!-- Stage 3 -->
+        <mxCell id="z_s3" value="STAGE 3 — COMMERCIAL FARM SCALE (LoRaWAN)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=1.5;fontColor=#1d4ed8;fontSize=12;fontStyle=1;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="108" width="510" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_a" value="Certified Commercial LoRaWAN Ear-Tags&#10;HKT / Herdwize • AES-128 Radio • 2–10km • 1–3yr Battery" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="152" width="460" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_b" value="Weatherproof LoRaWAN Gateway (RAK / Dragino) + ChirpStack&#10;Decrypts Packets -> Emits Exact Same Smart Farm MQTT JSON" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563eb;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="254" width="460" height="78" as="geometry" />
+        </mxCell>
+
+        <!-- Edge Box Agent -->
+        <mxCell id="z_edge" value="PER-FARM ON-SITE EDGE AI BOX AGENT (Jetson Orin Nano Super / Local GPU • edge_box_agent/)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#f1f5f9;strokeColor=#1e293b;strokeWidth=1.8;fontColor=#0f172a;fontSize=12;fontStyle=1;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="30" y="408" width="1620" height="356" as="geometry" />
+        </mxCell>
+        <mxCell id="eb_ing" value="Multi-Camera RTSP Ingest&#10;PoE Barn Cameras + Watchdog" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="454" width="290" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="eb_cv" value="TensorRT / ONNX CV Runner&#10;Unified Detector + Stage B Privacy Blur&#10;Quadruped &amp; Flock Router" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="390" y="454" width="330" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="eb_ring" value="15s Circular RAM Clip Buffer&#10;Exports Blurred 10–15s MP4 Clips&#10;(5s Pre + 10s Post Event)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffedd5;strokeColor=#ea580c;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="454" width="320" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="eb_mqtt" value="Local Barn Mosquitto Bridge&#10;Receives ESP32 / LoRaWAN Telemetry&#10;Triggers Local Offline Siren Instantly" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="454" width="500" height="74" as="geometry" />
+        </mxCell>
+
+        <mxCell id="eb_sql" value="LOCAL SQLITE OFFLINE RING-BUFFER QUEUE&#10;Persists Every Event, Telemetry Batch &amp; Clip Locally First (status = 'pending' -&gt; 'synced')&#10;Survives Hours of Rural 4G / Fiber Outages With Zero Data Loss" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#1e293b;strokeColor=#0f172a;fontColor=#ffffff;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="566" width="840" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="eb_sync" value="Idempotent Cloud Auto-Sync Client&#10;• Replays Pending Queue in Chronological Order&#10;• mTLS MQTT Publish + HTTPS Presigned Clip Upload&#10;• Heartbeat: Edge CPU/GPU Temp, FPS &amp; Queue Depth" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#0f172a;fontSize=11;fontStyle=1;align=left;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="940" y="576" width="680" height="148" as="geometry" />
+        </mxCell>
+
+        <!-- Cloud Destination -->
+        <mxCell id="z_cld" value="CENTRAL BACKEND &amp; MEDIA PLATFORM (UNIFIED WIRE CONTRACT ACROSS ALL 3 STAGES)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#eff6ff;strokeColor=#1d4ed8;strokeWidth=1.5;fontColor=#1d4ed8;fontSize=12;fontStyle=1;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="30" y="800" width="1620" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="cl_1" value="Central MQTT Broker (mTLS + Per-Farm ACL)&#10;smartfarm/{farm_id}/{edge_id}/telemetry/...&#10;smartfarm/{farm_id}/{edge_id}/vision/events/..." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1d4ed8;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="848" width="500" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="cl_2" value="FastAPI Backend + MinIO Encrypted Storage&#10;Idempotent Event Persistence + Multimodal Fusion&#10;QR Provisioning (iot_devices &lt;-&gt; animal_id)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1d4ed8;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="848" width="500" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="cl_3" value="MediaMTX Live Relay&#10;Authenticated WebRTC (Desktop) &amp; HLS (Mobile)&#10;Path: farm_{farm_id}/cam_{camera_id}" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1d4ed8;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="848" width="480" height="120" as="geometry" />
+        </mxCell>
+
+        <!-- Arrows -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#16a34a;strokeWidth=1.6;" edge="1" parent="1" source="eb_ing" target="eb_cv"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#ea580c;strokeWidth=1.6;" edge="1" parent="1" source="eb_cv" target="eb_ring"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#0f172a;strokeWidth=1.6;" edge="1" parent="1" source="eb_ring" target="eb_sql"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2563eb;strokeWidth=1.6;" edge="1" parent="1" source="eb_mqtt" target="eb_sql"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#16a34a;strokeWidth=1.8;" edge="1" parent="1" source="eb_sql" target="eb_sync"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#dc2626;strokeWidth=1.8;dashed=1;" edge="1" parent="1" source="eb_mqtt" target="s2_c"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#16a34a;strokeWidth=1.6;" edge="1" parent="1" source="s2_a" target="eb_mqtt"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2563eb;strokeWidth=1.6;" edge="1" parent="1" source="s3_a" target="s3_b"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2563eb;strokeWidth=1.6;" edge="1" parent="1" source="s3_b" target="eb_mqtt"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1d4ed8;strokeWidth=1.8;" edge="1" parent="1" source="eb_sync" target="cl_1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1d4ed8;strokeWidth=1.8;" edge="1" parent="1" source="eb_sync" target="cl_2"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" fill="none">
+  <rect width="1440" height="900" fill="#0B1117"/>
+
+  <!-- Top Control Bar -->
+  <rect x="0" y="0" width="1440" height="68" fill="#101820" stroke="#1E293B"/>
+  <text x="28" y="40" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="18" font-weight="700">Live Camera Wall — Nile Dairy Farm (WebRTC / WHEP)</text>
+
+  <!-- Grid Layout Buttons -->
+  <rect x="520" y="18" width="44" height="32" rx="6" fill="#1C2733"/>
+  <text x="534" y="39" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12" font-weight="700">1x1</text>
+  <rect x="572" y="18" width="44" height="32" rx="6" fill="#1B4332" stroke="#40916C"/>
+  <text x="584" y="39" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="700">2x2</text>
+  <rect x="624" y="18" width="44" height="32" rx="6" fill="#1C2733"/>
+  <text x="636" y="39" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12" font-weight="700">3x3</text>
+  <rect x="676" y="18" width="44" height="32" rx="6" fill="#1C2733"/>
+  <text x="688" y="39" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12" font-weight="700">4x4</text>
+
+  <!-- Overlay Toggles -->
+  <rect x="770" y="18" width="176" height="32" rx="16" fill="#052E16" stroke="#16A34A"/>
+  <text x="790" y="39" fill="#86EFAC" font-family="Inter, sans-serif" font-size="12" font-weight="600">AI Boxes + Pose: ON</text>
+  <rect x="960" y="18" width="194" height="32" rx="16" fill="#451A03" stroke="#D97706"/>
+  <text x="978" y="39" fill="#FCD34D" font-family="Inter, sans-serif" font-size="12" font-weight="600">Stage B Privacy Blur: ON</text>
+  <rect x="1168" y="18" width="244" height="32" rx="8" fill="#1C2733" stroke="#334155"/>
+  <text x="1186" y="39" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Edge Box #01 • 24 FPS • 290ms</text>
+
+  <!-- 2x2 Camera Grid -->
+  <!-- Cam 1: CRITICAL FALL -->
+  <g transform="translate(24, 90)">
+    <rect width="684" height="382" rx="12" fill="#131C24" stroke="#DC2626" stroke-width="2.5"/>
+    <rect x="16" y="16" width="240" height="28" rx="6" fill="#0B1117" fill-opacity="0.85"/>
+    <text x="28" y="35" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="700">CAM-01 • Barn 2 / Pen B (Overhead)</text>
+    <rect x="556" y="16" width="112" height="28" rx="6" fill="#DC2626"/>
+    <text x="572" y="35" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="700">CRITICAL FALL</text>
+    <!-- Simulated Canvas Bounding Boxes -->
+    <rect x="148" y="146" width="210" height="128" rx="4" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="6 3"/>
+    <rect x="148" y="122" width="196" height="24" fill="#DC2626"/>
+    <text x="156" y="138" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">COW #14 • FALLEN 195s</text>
+    <!-- Blurred Worker Privacy Box -->
+    <rect x="490" y="110" width="74" height="142" rx="8" fill="#334155" fill-opacity="0.85" stroke="#D97706" stroke-width="1.5"/>
+    <text x="498" y="185" fill="#FCD34D" font-family="Inter, sans-serif" font-size="10" font-weight="700">PRIVACY BLUR</text>
+    <!-- Bottom Bar -->
+    <rect x="0" y="340" width="684" height="42" rx="0" fill="#450A0A"/>
+    <text x="16" y="366" fill="#FEE2E2" font-family="Inter, sans-serif" font-size="12" font-weight="600">Alert Sent to Mobile &amp; Triage • 12s Encrypted Clip Saved • Inspect Animal</text>
+  </g>
+
+  <!-- Cam 2: WALKWAY LAMENESS POSE -->
+  <g transform="translate(732, 90)">
+    <rect width="684" height="382" rx="12" fill="#131C24" stroke="#263442" stroke-width="1.5"/>
+    <rect x="16" y="16" width="256" height="28" rx="6" fill="#0B1117" fill-opacity="0.85"/>
+    <text x="28" y="35" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="700">CAM-02 • Barn 1 Walkway (Side-View)</text>
+    <rect x="572" y="16" width="96" height="28" rx="6" fill="#052E16" stroke="#16A34A"/>
+    <text x="588" y="35" fill="#86EFAC" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">LIVE 280ms</text>
+    <!-- Simulated Quadruped Pose Skeleton Overlay -->
+    <rect x="210" y="132" width="250" height="156" rx="4" stroke="#D97706" stroke-width="2"/>
+    <rect x="210" y="108" width="222" height="24" fill="#D97706"/>
+    <text x="218" y="124" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">COW #07 • LIMP SCORE 0.78</text>
+    <polyline points="240,188 295,174 360,178 418,190" stroke="#38BDF8" stroke-width="2.5" fill="none"/>
+    <circle cx="240" cy="188" r="5" fill="#38BDF8"/>
+    <circle cx="295" cy="174" r="5" fill="#38BDF8"/>
+    <circle cx="360" cy="178" r="5" fill="#38BDF8"/>
+    <circle cx="418" cy="190" r="5" fill="#38BDF8"/>
+    <text x="16" y="366" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">SuperAnimal-Quadruped Keypoints + Bi-LSTM Gait Branch Active</text>
+  </g>
+
+  <!-- Cam 3: PAIRWISE AGGRESSION -->
+  <g transform="translate(24, 494)">
+    <rect width="684" height="382" rx="12" fill="#131C24" stroke="#EA580C" stroke-width="2"/>
+    <rect x="16" y="16" width="248" height="28" rx="6" fill="#0B1117" fill-opacity="0.85"/>
+    <text x="28" y="35" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="700">CAM-03 • Barn 1 Pen A (IR Night)</text>
+    <rect x="546" y="16" width="122" height="28" rx="6" fill="#EA580C"/>
+    <text x="560" y="35" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="700">HIGH AGGRESSION</text>
+    <rect x="180" y="140" width="310" height="145" rx="4" stroke="#EA580C" stroke-width="2"/>
+    <rect x="180" y="116" width="244" height="24" fill="#EA580C"/>
+    <text x="188" y="132" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">PAIR #11 &lt;-&gt; #22 • FIGHTING</text>
+    <text x="16" y="366" fill="#FDBA74" font-family="Inter, sans-serif" font-size="12">IR Night Mode • Pairwise Velocity &amp; Temporal Fighting Classifier Active</text>
+  </g>
+
+  <!-- Cam 4: FLOCK OPTICAL FLOW -->
+  <g transform="translate(732, 494)">
+    <rect width="684" height="382" rx="12" fill="#131C24" stroke="#263442" stroke-width="1.5"/>
+    <rect x="16" y="16" width="286" height="28" rx="6" fill="#0B1117" fill-opacity="0.85"/>
+    <text x="28" y="35" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="700">CAM-04 • Poultry House 1 (Ceiling Flock)</text>
+    <rect x="572" y="16" width="96" height="28" rx="6" fill="#052E16" stroke="#16A34A"/>
+    <text x="588" y="35" fill="#86EFAC" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">LIVE 310ms</text>
+    <!-- Heatmap Clusters -->
+    <circle cx="240" cy="200" r="72" fill="#16A34A" fill-opacity="0.22" stroke="#16A34A"/>
+    <circle cx="430" cy="215" r="64" fill="#D97706" fill-opacity="0.25" stroke="#D97706"/>
+    <text x="190" y="204" fill="#86EFAC" font-family="Inter, sans-serif" font-size="11" font-weight="600">Normal Dispersion</text>
+    <text x="384" y="220" fill="#FCD34D" font-family="Inter, sans-serif" font-size="11" font-weight="600">Mild Clustering</text>
+    <text x="16" y="366" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Flock Optical-Flow Branch • Motion Energy 0.68 • THI 71.2 (Normal)</text>
+  </g>
+</svg>

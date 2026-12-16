@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+  <rect width="390" height="844" rx="36" fill="#F8FAFC"/>
+
+  <!-- Critical Red Header -->
+  <rect x="0" y="0" width="390" height="106" fill="#DC2626"/>
+  <text x="20" y="54" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="16" font-weight="700">&lt;- CRITICAL ALARM</text>
+  <text x="20" y="80" fill="#FEE2E2" font-family="Inter, sans-serif" font-size="12" font-weight="600">Nile Dairy Farm • Barn 2 / Pen B • 2 min ago</text>
+
+  <!-- 12s Encrypted Clip Player -->
+  <rect x="16" y="122" width="358" height="210" rx="16" fill="#0B1117"/>
+  <rect x="28" y="136" width="212" height="24" rx="6" fill="#052E16" stroke="#16A34A"/>
+  <text x="38" y="152" fill="#86EFAC" font-family="Inter, sans-serif" font-size="10" font-weight="700">Privacy Verified: 1 Worker Blurred</text>
+  <circle cx="195" cy="224" r="28" fill="#1B4332" stroke="#40916C" stroke-width="2"/>
+  <polygon points="188,212 210,224 188,236" fill="#FFFFFF"/>
+  <rect x="28" y="302" width="334" height="6" rx="3" fill="#334155"/>
+  <rect x="28" y="302" width="150" height="6" rx="3" fill="#DC2626"/>
+  <text x="28" y="322" fill="#CBD5E1" font-family="JetBrains Mono, monospace" font-size="10">00:05 / 00:12 • AES-256 Encrypted Event Clip</text>
+
+  <!-- Animal & Multimodal Summary Card -->
+  <rect x="16" y="346" width="358" height="162" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="32" y="376" fill="#0F172A" font-family="Inter, sans-serif" font-size="16" font-weight="700">Cow #EG-402 — Fallen (&gt; 195s)</text>
+  <text x="32" y="400" fill="#475569" font-family="Inter, sans-serif" font-size="12">Lactating Dairy Cattle • Collar COLLAR-EG-0042</text>
+  <line x1="32" y1="416" x2="358" y2="416" stroke="#E2E8F0"/>
+  <text x="32" y="440" fill="#DC2626" font-family="Inter, sans-serif" font-size="12" font-weight="600">• Vision: Motionless ground recumbency (0.91)</text>
+  <text x="32" y="464" fill="#EA580C" font-family="Inter, sans-serif" font-size="12" font-weight="600">• Collar Temp: 39.6 C (+1.4 C above 14d baseline)</text>
+  <text x="32" y="488" fill="#D97706" font-family="Inter, sans-serif" font-size="12" font-weight="600">• Barn Env: Ambient THI 84.1 (Heat Stress)</text>
+
+  <!-- Clinical Disclaimer Banner -->
+  <rect x="16" y="522" width="358" height="44" rx="12" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="32" y="549" fill="#92400E" font-family="Inter, sans-serif" font-size="12" font-weight="700">Early-Warning Screening — Inspect Animal Now</text>
+
+  <!-- Active Learning Large Touch Buttons (>= 52dp) -->
+  <text x="20" y="594" fill="#475569" font-family="Inter, sans-serif" font-size="11" font-weight="700">CONFIRM VERDICT (IMPROVES AI ACCURACY)</text>
+
+  <rect x="16" y="608" width="358" height="54" rx="14" fill="#16A34A"/>
+  <text x="195" y="640" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="15" font-weight="700">Confirm True Alarm</text>
+
+  <rect x="16" y="674" width="358" height="54" rx="14" fill="#1B4332"/>
+  <text x="195" y="706" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="15" font-weight="700">Vet Confirmed + Add Clinical Note</text>
+
+  <rect x="16" y="740" width="358" height="52" rx="14" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+  <text x="195" y="771" text-anchor="middle" fill="#334155" font-family="Inter, sans-serif" font-size="14" font-weight="600">Mark False Alarm</text>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" fill="none">
+  <rect width="1440" height="900" fill="#0B1117"/>
+
+  <!-- Top Header -->
+  <rect x="0" y="0" width="1440" height="64" fill="#101820" stroke="#1E293B"/>
+  <text x="24" y="38" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="18" font-weight="700">Alert Triage Workbench — Split-Screen Review &amp; Active Learning</text>
+  <rect x="1030" y="16" width="386" height="32" rx="8" fill="#1E293B" stroke="#D97706"/>
+  <text x="1046" y="37" fill="#FCD34D" font-family="Inter, sans-serif" font-size="11" font-weight="600">Early-Warning Screening — Inspect Animal (Not a Diagnosis)</text>
+
+  <!-- Left Column: Alert Queue -->
+  <rect x="16" y="80" width="320" height="804" rx="12" fill="#131C24" stroke="#263442"/>
+  <text x="34" y="114" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="15" font-weight="700">Prioritized Queue (6 Open)</text>
+  <rect x="34" y="128" width="70" height="26" rx="13" fill="#DC2626"/>
+  <text x="48" y="145" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="700">Critical</text>
+  <rect x="112" y="128" width="58" height="26" rx="13" fill="#1C2733"/>
+  <text x="128" y="145" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">High</text>
+  <rect x="178" y="128" width="72" height="26" rx="13" fill="#1C2733"/>
+  <text x="192" y="145" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">Medium</text>
+
+  <!-- Selected Queue Item -->
+  <rect x="28" y="170" width="296" height="104" rx="10" fill="#450A0A" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="42" y="194" fill="#FCA5A5" font-family="Inter, sans-serif" font-size="11" font-weight="700">CRITICAL • 2m ago</text>
+  <text x="42" y="218" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="14" font-weight="700">Cow #EG-402 Fallen (&gt; 195s)</text>
+  <text x="42" y="240" fill="#FEE2E2" font-family="Inter, sans-serif" font-size="12">Nile Dairy • Barn 2 / Pen B</text>
+  <text x="42" y="260" fill="#FCA5A5" font-family="Inter, sans-serif" font-size="11">Multimodal: Vision + Collar Temp</text>
+
+  <rect x="28" y="288" width="296" height="92" rx="10" fill="#1C2733"/>
+  <text x="42" y="312" fill="#FDBA74" font-family="Inter, sans-serif" font-size="11" font-weight="700">HIGH • 14m ago</text>
+  <text x="42" y="336" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="14" font-weight="600">Fighting Pen A (Tracks #11, #22)</text>
+  <text x="42" y="358" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Nile Dairy • Barn 1</text>
+
+  <rect x="28" y="394" width="296" height="92" rx="10" fill="#1C2733"/>
+  <text x="42" y="418" fill="#FCD34D" font-family="Inter, sans-serif" font-size="11" font-weight="700">MEDIUM • 38m ago</text>
+  <text x="42" y="442" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="14" font-weight="600">Buffalo #BF-118 Lameness</text>
+  <text x="42" y="464" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Fayoum Ranch • Walkway 1</text>
+
+  <!-- Center Column: 12s Encrypted Video Clip + Active Learning Controls -->
+  <rect x="352" y="80" width="688" height="804" rx="12" fill="#131C24" stroke="#263442"/>
+  <text x="376" y="116" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="18" font-weight="700">[Nile Dairy • Barn 2 / Pen B] Cow #EG-402 — Fallen Recumbency</text>
+  <text x="376" y="138" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">AES-256 Encrypted MinIO Clip • Auto-Purges in 30d unless locked for retraining</text>
+
+  <!-- Video Player Frame -->
+  <rect x="376" y="156" width="640" height="360" rx="10" fill="#0B1117" stroke="#334155"/>
+  <rect x="394" y="174" width="234" height="26" rx="6" fill="#052E16" stroke="#16A34A"/>
+  <text x="408" y="191" fill="#86EFAC" font-family="Inter, sans-serif" font-size="11" font-weight="700">Stage B Privacy Verified: 1 Human Blurred</text>
+  <circle cx="696" cy="336" r="34" fill="#1B4332" stroke="#40916C" stroke-width="2"/>
+  <polygon points="688,322 714,336 688,350" fill="#FFFFFF"/>
+  <rect x="394" y="482" width="604" height="8" rx="4" fill="#1E293B"/>
+  <rect x="394" y="482" width="280" height="8" rx="4" fill="#DC2626"/>
+  <text x="394" y="506" fill="#CBD5E1" font-family="JetBrains Mono, monospace" font-size="11">00:05 / 00:12 (5s pre-event + 7s post-event)</text>
+
+  <!-- Multimodal Signal Breakdown -->
+  <rect x="376" y="536" width="640" height="132" rx="10" fill="#1C2733" stroke="#334155"/>
+  <text x="396" y="564" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="14" font-weight="700">Multimodal Fusion Signal Breakdown</text>
+  <text x="396" y="592" fill="#FEE2E2" font-family="Inter, sans-serif" font-size="13">1. Vision (Conf 0.91): Ground recumbency + zero motion for 195s</text>
+  <text x="396" y="618" fill="#FDBA74" font-family="Inter, sans-serif" font-size="13">2. Collar IMU/Temp: Compensated Core Temp 39.6 C (+1.4 C vs 14d EWMA)</text>
+  <text x="396" y="644" fill="#FCD34D" font-family="Inter, sans-serif" font-size="13">3. Barn Environment: Ambient THI 84.1 (Heat Stress Band)</text>
+
+  <!-- Active Learning Feedback Actions -->
+  <text x="376" y="704" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12" font-weight="700">OPERATOR / VET VERDICT (FEEDS ACTIVE LEARNING + IMMUTABLE AUDIT LOG)</text>
+  <rect x="376" y="720" width="200" height="50" rx="10" fill="#16A34A"/>
+  <text x="408" y="750" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="14" font-weight="700">Confirm True Alarm</text>
+
+  <rect x="592" y="720" width="196" height="50" rx="10" fill="#1C2733" stroke="#64748B"/>
+  <text x="630" y="750" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="14" font-weight="600">Mark False Alarm</text>
+
+  <rect x="804" y="720" width="212" height="50" rx="10" fill="#1B4332" stroke="#40916C"/>
+  <text x="836" y="750" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="14" font-weight="700">Vet Confirmed + Note</text>
+
+  <rect x="376" y="790" width="640" height="48" rx="10" fill="#101820" stroke="#2563EB"/>
+  <text x="580" y="819" fill="#93C5FD" font-family="Inter, sans-serif" font-size="13" font-weight="600">+ Assign Immediate Barn Inspection Task to Employee</text>
+
+  <!-- Right Column: Animal Profile & 7-Day ECharts Sparklines -->
+  <rect x="1056" y="80" width="368" height="804" rx="12" fill="#131C24" stroke="#263442"/>
+  <text x="1078" y="116" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="16" font-weight="700">Animal Context — Cow #EG-402</text>
+  <rect x="1078" y="132" width="324" height="128" rx="10" fill="#1C2733"/>
+  <text x="1096" y="160" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="13">Species: Dairy Cattle (Holstein Mix)</text>
+  <text x="1096" y="186" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="13">Physio State: Lactating (Day 14 Post-Calving)</text>
+  <text x="1096" y="212" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="13">Collar: COLLAR-EG-0042 (87% Batt)</text>
+  <text x="1096" y="238" fill="#40916C" font-family="Inter, sans-serif" font-size="12" font-weight="600">View Full Veterinary Health Ledger -&gt;</text>
+
+  <!-- 7-Day Temp Sparkline -->
+  <rect x="1078" y="280" width="324" height="220" rx="10" fill="#101820" stroke="#263442"/>
+  <text x="1096" y="308" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="700">7-Day Core Temp vs. EWMA Baseline</text>
+  <rect x="1096" y="388" width="288" height="44" fill="#16A34A" fill-opacity="0.16"/>
+  <polyline points="1100,412 1148,408 1196,416 1244,405 1292,395 1340,360 1378,334" stroke="#DC2626" stroke-width="2.5" fill="none"/>
+  <circle cx="1378" cy="334" r="5" fill="#DC2626"/>
+  <text x="1096" y="482" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">EWMA 38.2 C | Current 39.6 C (Z = +3.1)</text>
+
+  <!-- 7-Day Activity Sparkline -->
+  <rect x="1078" y="520" width="324" height="220" rx="10" fill="#101820" stroke="#263442"/>
+  <text x="1096" y="548" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="700">7-Day IMU Activity Index (ODBA)</text>
+  <polyline points="1100,590 1148,582 1196,596 1244,608 1292,638 1340,678 1378,700" stroke="#EA580C" stroke-width="2.5" fill="none"/>
+  <circle cx="1378" cy="700" r="5" fill="#EA580C"/>
+  <text x="1096" y="722" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">Activity -48% drop over last 18 hours</text>
+</svg>

@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" fill="none">
+  <!-- Canvas -->
+  <rect width="1440" height="900" fill="#0B1117"/>
+
+  <!-- Left Navigation Sidebar -->
+  <rect x="0" y="0" width="256" height="900" fill="#101820" stroke="#1E293B"/>
+  <rect x="20" y="20" width="216" height="48" rx="10" fill="#1B4332"/>
+  <text x="38" y="49" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="16" font-weight="700">SMART FARM OS</text>
+
+  <text x="24" y="100" fill="#64748B" font-family="Inter, sans-serif" font-size="11" font-weight="700">MY FARMS (3)</text>
+  <rect x="16" y="112" width="224" height="40" rx="8" fill="#1C2733" stroke="#40916C"/>
+  <circle cx="34" cy="132" r="5" fill="#40916C"/>
+  <text x="48" y="137" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="13" font-weight="600">All My Farms Overview</text>
+
+  <rect x="16" y="160" width="224" height="38" rx="8" fill="#131C24"/>
+  <circle cx="34" cy="179" r="5" fill="#DC2626"/>
+  <text x="48" y="184" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="13">Nile Dairy (Delta)</text>
+  <rect x="202" y="169" width="28" height="20" rx="10" fill="#DC2626"/>
+  <text x="212" y="183" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="700">2</text>
+
+  <rect x="16" y="204" width="224" height="38" rx="8" fill="#131C24"/>
+  <circle cx="34" cy="223" r="5" fill="#D97706"/>
+  <text x="48" y="228" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="13">Fayoum Buffalo &amp; Sheep</text>
+
+  <rect x="16" y="248" width="224" height="38" rx="8" fill="#131C24"/>
+  <circle cx="34" cy="267" r="5" fill="#16A34A"/>
+  <text x="48" y="272" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="13">Sharqia Poultry House</text>
+
+  <text x="24" y="324" fill="#64748B" font-family="Inter, sans-serif" font-size="11" font-weight="700">CONTROL ROOM</text>
+  <text x="32" y="356" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="13">Live Camera Wall (16)</text>
+  <text x="32" y="392" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="13">Alert Triage Workbench</text>
+  <text x="32" y="428" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="13">Telemetry &amp; ECharts</text>
+  <text x="32" y="464" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="13">Herd, Flocks &amp; Barns</text>
+  <text x="32" y="500" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="13">Edge &amp; IoT Fleet Health</text>
+  <text x="32" y="536" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="13">Active Learning Queue</text>
+  <text x="32" y="572" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="13">Staff RBAC &amp; Vet Reports</text>
+
+  <!-- Sidebar User Footer -->
+  <rect x="16" y="820" width="224" height="60" rx="10" fill="#131C24" stroke="#263442"/>
+  <circle cx="42" cy="850" r="16" fill="#2D6A4F"/>
+  <text x="35" y="855" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="700">AT</text>
+  <text x="68" y="846" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">Ahmed Tarek</text>
+  <text x="68" y="864" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">Multi-Farm Owner • EN/AR</text>
+
+  <!-- Top Bar -->
+  <rect x="256" y="0" width="1184" height="72" fill="#101820" stroke="#1E293B"/>
+  <text x="284" y="34" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="20" font-weight="700">All My Farms — Executive Command Overview</text>
+  <text x="284" y="54" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Live WebSocket Sync Active • Early-Warning Screening Platform</text>
+  <rect x="1120" y="20" width="144" height="34" rx="8" fill="#1C2733" stroke="#334155"/>
+  <text x="1142" y="42" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12" font-weight="600">Export Vet PDF</text>
+  <rect x="1276" y="20" width="136" height="34" rx="8" fill="#1B4332"/>
+  <text x="1302" y="42" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="700">+ Add Farm</text>
+
+  <!-- Top KPI Cards -->
+  <g transform="translate(284, 96)">
+    <rect width="268" height="108" rx="12" fill="#131C24" stroke="#263442"/>
+    <text x="20" y="32" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12" font-weight="600">TOTAL MONITORED LIVESTOCK</text>
+    <text x="20" y="72" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="30" font-weight="700">1,420 + 8k</text>
+    <text x="20" y="94" fill="#40916C" font-family="Inter, sans-serif" font-size="12">Cattle, Buffalo, Sheep &amp; Poultry</text>
+  </g>
+  <g transform="translate(570, 96)">
+    <rect width="268" height="108" rx="12" fill="#450A0A" stroke="#DC2626" stroke-width="1.5"/>
+    <text x="20" y="32" fill="#FCA5A5" font-family="Inter, sans-serif" font-size="12" font-weight="700">ACTIVE CRITICAL ALARMS</text>
+    <text x="20" y="72" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="30" font-weight="700">2 Open</text>
+    <text x="20" y="94" fill="#FEE2E2" font-family="Inter, sans-serif" font-size="12">1 Fallen Cow • 1 Fighting Pen</text>
+  </g>
+  <g transform="translate(856, 96)">
+    <rect width="268" height="108" rx="12" fill="#131C24" stroke="#263442"/>
+    <text x="20" y="32" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12" font-weight="600">CAMERAS &amp; EDGE AI BOXES</text>
+    <text x="20" y="72" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="30" font-weight="700">16 / 16</text>
+    <text x="20" y="94" fill="#16A34A" font-family="Inter, sans-serif" font-size="12">3 Edge Boxes Online • Avg 24 FPS</text>
+  </g>
+  <g transform="translate(1142, 96)">
+    <rect width="268" height="108" rx="12" fill="#131C24" stroke="#263442"/>
+    <text x="20" y="32" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12" font-weight="600">IOT FLEET &amp; PEAK BARN THI</text>
+    <text x="20" y="72" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="30" font-weight="700">THI 84.1</text>
+    <text x="20" y="94" fill="#EA580C" font-family="Inter, sans-serif" font-size="12">184 Collars Online • Heat Alert B2</text>
+  </g>
+
+  <!-- Main Multi-Farm Health Matrix Table -->
+  <rect x="284" y="228" width="772" height="390" rx="12" fill="#131C24" stroke="#263442"/>
+  <text x="306" y="262" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="16" font-weight="700">Multi-Farm Health Matrix</text>
+  <line x1="284" y1="280" x2="1056" y2="280" stroke="#263442"/>
+  <text x="306" y="308" fill="#64748B" font-family="Inter, sans-serif" font-size="11" font-weight="700">FARM SITE</text>
+  <text x="530" y="308" fill="#64748B" font-family="Inter, sans-serif" font-size="11" font-weight="700">SPECIES</text>
+  <text x="665" y="308" fill="#64748B" font-family="Inter, sans-serif" font-size="11" font-weight="700">ALARMS</text>
+  <text x="795" y="308" fill="#64748B" font-family="Inter, sans-serif" font-size="11" font-weight="700">BARN THI</text>
+  <text x="910" y="308" fill="#64748B" font-family="Inter, sans-serif" font-size="11" font-weight="700">EDGE STATUS</text>
+
+  <!-- Row 1 -->
+  <rect x="300" y="324" width="740" height="76" rx="10" fill="#1C2733"/>
+  <text x="316" y="354" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="14" font-weight="700">Nile Dairy Farm</text>
+  <text x="316" y="376" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Delta • 420 Cows • 8 Cams</text>
+  <text x="530" y="366" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="13">Dairy Cattle</text>
+  <rect x="665" y="346" width="84" height="24" rx="12" fill="#DC2626"/>
+  <text x="678" y="362" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="700">2 CRITICAL</text>
+  <text x="795" y="366" fill="#EA580C" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">84.1</text>
+  <text x="910" y="366" fill="#16A34A" font-family="Inter, sans-serif" font-size="12" font-weight="600">Online (24 FPS)</text>
+
+  <!-- Row 2 -->
+  <rect x="300" y="414" width="740" height="76" rx="10" fill="#17212B"/>
+  <text x="316" y="444" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="14" font-weight="700">Fayoum Mixed Ranch</text>
+  <text x="316" y="466" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Fayoum • 650 Buffalo/Sheep • 4 Cams</text>
+  <text x="530" y="456" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="13">Buffalo, Sheep</text>
+  <rect x="665" y="436" width="82" height="24" rx="12" fill="#D97706"/>
+  <text x="678" y="452" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="700">3 MEDIUM</text>
+  <text x="795" y="456" fill="#D97706" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">76.5</text>
+  <text x="910" y="456" fill="#16A34A" font-family="Inter, sans-serif" font-size="12" font-weight="600">Online (22 FPS)</text>
+
+  <!-- Row 3 -->
+  <rect x="300" y="504" width="740" height="76" rx="10" fill="#17212B"/>
+  <text x="316" y="534" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="14" font-weight="700">Sharqia Poultry House</text>
+  <text x="316" y="556" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Sharqia • 8,000 Broilers • 4 Cams</text>
+  <text x="530" y="546" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="13">Poultry Flock</text>
+  <rect x="665" y="526" width="78" height="24" rx="12" fill="#16A34A"/>
+  <text x="680" y="542" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="700">HEALTHY</text>
+  <text x="795" y="546" fill="#16A34A" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">71.2</text>
+  <text x="910" y="546" fill="#2563EB" font-family="Inter, sans-serif" font-size="12" font-weight="600">Synced (0 Q)</text>
+
+  <!-- Right Panel: Live Cross-Farm Alert Feed -->
+  <rect x="1076" y="228" width="334" height="644" rx="12" fill="#131C24" stroke="#263442"/>
+  <text x="1096" y="262" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="16" font-weight="700">Live Alert Stream</text>
+
+  <rect x="1094" y="282" width="298" height="122" rx="10" fill="#450A0A" stroke="#DC2626"/>
+  <text x="1108" y="306" fill="#FCA5A5" font-family="Inter, sans-serif" font-size="11" font-weight="700">CRITICAL • NILE DAIRY • BARN 2</text>
+  <text x="1108" y="330" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="14" font-weight="700">Cow #EG-402 Fallen (&gt; 195s)</text>
+  <text x="1108" y="352" fill="#FEE2E2" font-family="Inter, sans-serif" font-size="12">Collar 39.6 C + Motionless • 12s Clip</text>
+  <rect x="1108" y="366" width="118" height="26" rx="6" fill="#DC2626"/>
+  <text x="1126" y="383" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="700">Inspect Clip -&gt;</text>
+
+  <rect x="1094" y="420" width="298" height="112" rx="10" fill="#431407" stroke="#EA580C"/>
+  <text x="1108" y="444" fill="#FDBA74" font-family="Inter, sans-serif" font-size="11" font-weight="700">HIGH • NILE DAIRY • PEN A</text>
+  <text x="1108" y="468" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="14" font-weight="700">Pairwise Fighting Detected</text>
+  <text x="1108" y="490" fill="#FFEDD5" font-family="Inter, sans-serif" font-size="12">Tracks #14 &amp; #22 • Velocity Spike</text>
+
+  <rect x="1094" y="548" width="298" height="112" rx="10" fill="#451A03" stroke="#D97706"/>
+  <text x="1108" y="572" fill="#FCD34D" font-family="Inter, sans-serif" font-size="11" font-weight="700">MEDIUM • FAYOUM • WALKWAY 1</text>
+  <text x="1108" y="596" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="14" font-weight="700">Buffalo #BF-118 Lameness Risk</text>
+  <text x="1108" y="618" fill="#FEF3C7" font-family="Inter, sans-serif" font-size="12">Bi-LSTM Gait Score 0.79 • Inspect</text>
+
+  <!-- Bottom ECharts Cross-Farm THI & Anomaly Trend Placeholder -->
+  <rect x="284" y="638" width="772" height="234" rx="12" fill="#131C24" stroke="#263442"/>
+  <text x="306" y="670" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="15" font-weight="700">7-Day Cross-Farm Alert Volume &amp; Peak THI Trend (Apache ECharts)</text>
+  <polyline points="320,820 420,790 520,805 620,750 720,770 820,715 920,730 1020,695" fill="none" stroke="#EA580C" stroke-width="3"/>
+  <polyline points="320,840 420,832 520,826 620,810 720,820 820,785 920,800 1020,790" fill="none" stroke="#40916C" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="320" y="858" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">Disclaimer: Smart Farm is an Early-Warning Screening Tool ("Inspect Animal") — Not a Veterinary Diagnosis.</text>
+</svg>
